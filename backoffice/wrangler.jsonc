@@ -1,0 +1,9 @@
+{
+  // Engineering Forge backoffice: static files only, built from this repository.
+  // Open while testing (owner, 2026-12-16). Secrets/account are registered by the owner.
+  "name": "engineering-forge-backoffice",
+  "compatibility_date": "2026-12-16",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": { "directory": "./dist", "not_found_handling": "single-page-application" }
+}
